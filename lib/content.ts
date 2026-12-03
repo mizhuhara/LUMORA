@@ -5,7 +5,7 @@ export const site = {
   handle: "@lumorafolio",
   instagram: "https://instagram.com/lumorafolio",
   tagline: "Ideas made digital. Built with creativity. ✦",
-  email: "halo@lumora.id",
+  email: "lumorafolio@gmail.com",
   whatsapp: "6281200000000",
   location: "Jakarta, Indonesia",
   status: "Slot Q1 2027 Terbuka",
