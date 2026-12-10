@@ -59,7 +59,7 @@ function FolderCard({
 
           {/* 3 Stacked Project Preview Cards */}
           <div className="pointer-events-none absolute inset-x-0 top-3 z-10 flex justify-center">
-            {folder.projects.map((project, cardIdx) => {
+            {folder.projects.slice(0, 3).map((project, cardIdx) => {
               const cfg = cardTransforms[cardIdx] ?? cardTransforms[1];
               return (
                 <motion.div

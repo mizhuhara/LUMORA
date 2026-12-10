@@ -110,9 +110,9 @@ export const portfolioFolders: PortfolioFolder[] = [
         problem:
           "Restoran, bakery, dan UMKM kuliner sering membuang makanan layak konsumsi di akhir hari karena belum ada kanal promosi cepat untuk harga diskon pickup.",
         solution:
-          "Membangun halaman utama pickup-first yang menampilkan penawaran surplus terdekat, potongan harga jelas, slot waktu ambil, dan alur reservasi instan.",
+          "Membangun platform pickup-first lintas web & mobile dengan pratinjau peta lokasi, pembayaran Midtrans Snap, barcode pickup, dan alur reservasi instan.",
         result: "Mempercepat perputaran stok harian mitra kuliner & menekan food waste",
-        techStack: ["Laravel 13", "Sanctum", "Tailwind CSS", "Vite"],
+        techStack: ["Flutter", "Dart", "Laravel 13", "Midtrans Snap", "Tailwind CSS"],
         liveUrl: "https://github.com/mizhuhara/FoodRescue",
         accent: "#2563EB",
       },
@@ -161,10 +161,10 @@ export const portfolioFolders: PortfolioFolder[] = [
         year: "2026",
         image: "/images/bamtour-portal.jpg",
         problem:
-          "Pengelolaan paket tur, jadwal keberangkatan, penagihan deposit invoice, hingga memo eksekutif masih tersebar di dokumen terpisah.",
+          "Pengelolaan paket tur, database harga vendor (hotel, bundling, fast boat, transport), jadwal keberangkatan, dan penagihan invoice masih tersebar di dokumen terpisah.",
         solution:
-          "Membangun portal profil & sistem operasional terintegrasi untuk manajemen booking, kalender tur, multi-currency, deposit invoice, hingga closing file.",
-        result: "Satu portal terpadu dari presentasi paket hingga operasional keuangan tur",
+          "Membangun portal profil & sistem operasional responsif hingga 320px mencakup booking, kalender tur, Price Database bundling multi-foto dengan kompresi gambar quotation, multi-currency, dan deposit invoice.",
+        result: "Satu portal terpadu dari katalog harga vendor hingga operasional keuangan tur",
         techStack: ["Laravel 13", "Tailwind CSS", "esbuild", "PHP 8.3"],
         liveUrl: "https://github.com/mizhuhara",
         accent: "#2563EB",
@@ -204,9 +204,24 @@ export const portfolioFolders: PortfolioFolder[] = [
   {
     id: "web-app",
     category: "Web App",
-    tagline: "Dashboard, platform baca, dan sistem operasional skalabel.",
-    countLabel: "03 Proyek",
+    tagline: "Dashboard, platform baca, AI vision, dan sistem operasional skalabel.",
+    countLabel: "04 Proyek",
     projects: [
+      {
+        id: "caturmc-vision",
+        title: "caturMC — AI Chess Vision",
+        client: "Sistem Computer Vision Real-Time",
+        year: "2026",
+        image: "/images/caturmc-vision.jpg",
+        problem:
+          "Digitalisasi posisi papan catur fisik secara real-time dari kamera sering terkendala distorsi perspektif, pencahayaan, dan klasifikasi 12 jenis bidak.",
+        solution:
+          "Membangun pipeline Computer Vision berbasis YOLO26s (CUDA GPU) dengan kalibrasi homografi 4-sudut, pemetaan otomatis ke grid 8×8, serta evaluasi dataset 12 kelas bidak.",
+        result: "Deteksi bidak dan pemetaan koordinat papan 8×8 berjalan real-time via webcam GPU",
+        techStack: ["Python", "YOLO26s", "CUDA", "OpenCV", "Homography"],
+        liveUrl: "https://github.com/mizhuhara/caturMC",
+        accent: "#2563EB",
+      },
       {
         id: "kageyomi-platform",
         title: "KAGEYOMI Reading Platform",
@@ -239,16 +254,16 @@ export const portfolioFolders: PortfolioFolder[] = [
       },
       {
         id: "foodrescue-webapp",
-        title: "FoodRescue Partner & API",
-        client: "Web App & Mobile Backend",
+        title: "FoodRescue Mobile & Partner",
+        client: "Web App, Mobile Flutter & API",
         year: "2026",
         image: "/images/foodrescue-web.jpg",
         problem:
-          "Mitra restoran membutuhkan sistem cepat untuk mengunggah sisa porsi harian, mengatur jam pickup, dan memverifikasi pesanan pelanggan.",
+          "Mitra restoran dan admin membutuhkan dashboard lintas perangkat untuk mengunggah surplus harian, memantau performa penjualan, dan memverifikasi pickup pelanggan secara cepat.",
         solution:
-          "Merancang aplikasi web & REST API berbasis Laravel Sanctum untuk manajemen stok surplus real-time, reservasi pengguna, dan integrasi klien mobile.",
-        result: "Sinkronisasi stok surplus dan jendela waktu pickup berjalan otomatis",
-        techStack: ["Laravel 13", "Laravel Sanctum", "Tailwind CSS", "MySQL"],
+          "Mengembangkan aplikasi mobile Flutter untuk Super Admin & Partner lengkap dengan grafik animasi, upload foto, Midtrans Snap, pratinjau peta, dan pemindai barcode pickup berbasis REST API Laravel Sanctum.",
+        result: "Verifikasi pickup barcode, pembayaran digital, dan analitik mitra berjalan real-time",
+        techStack: ["Flutter", "Dart", "Laravel 13", "Laravel Sanctum", "Midtrans Snap", "MySQL"],
         liveUrl: "https://github.com/mizhuhara/FoodRescue",
         accent: "#3B82F6",
       },
