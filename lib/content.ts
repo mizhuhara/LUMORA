@@ -99,8 +99,23 @@ export const portfolioFolders: PortfolioFolder[] = [
     id: "landing-page",
     category: "Landing Page",
     tagline: "Fokus konversi, storytelling tajam, dan CTA cepat.",
-    countLabel: "03 Proyek",
+    countLabel: "04 Proyek",
     projects: [
+      {
+        id: "undangan-digital-pawiwahan",
+        title: "Undangan Digital Pawiwahan Bali",
+        client: "Katalog Produk Digital Lumora",
+        year: "2026",
+        image: "/images/undangan-digital.jpg",
+        problem:
+          "Calon pengantin sering kesulitan membandingkan desain, fitur, dan harga paket undangan digital adat Bali secara cepat sebelum memesan.",
+        solution:
+          "Membangun katalog landing page ringan dengan 4 tipe tema berjenjang (Rp 69rb–Rp 269rb), pratinjau undangan interaktif langsung di browser, dan pemesanan cepat ke WhatsApp.",
+        result: "Calon klien bisa langsung pratinjau 4 tema & pesan paket dalam satu alur tanpa antre chat",
+        techStack: ["HTML5", "CSS3", "JavaScript ES6", "Vercel"],
+        liveUrl: "https://undangan-digital-teal-gamma.vercel.app",
+        accent: "#2563EB",
+      },
       {
         id: "foodrescue-landing",
         title: "FoodRescue — Save Food",
