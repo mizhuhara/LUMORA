@@ -176,10 +176,10 @@ export const portfolioFolders: PortfolioFolder[] = [
         year: "2026",
         image: "/images/bamtour-portal.jpg",
         problem:
-          "Pengelolaan paket tur, database harga vendor (hotel, bundling, fast boat, transport), jadwal keberangkatan, dan penagihan invoice masih tersebar di dokumen terpisah.",
+          "Pengelolaan paket tur, database harga vendor (hotel, bundling, fast boat, transport), quotation, service voucher, dan deposit invoice masih tersebar di dokumen terpisah.",
         solution:
-          "Membangun portal profil & sistem operasional responsif hingga 320px mencakup booking, kalender tur, Price Database bundling multi-foto dengan kompresi gambar quotation, multi-currency, dan deposit invoice.",
-        result: "Satu portal terpadu dari katalog harga vendor hingga operasional keuangan tur",
+          "Membangun portal profil & sistem operasional responsif hingga 320px mencakup booking, kalender tur, Price Database bundling multi-foto (tipe kamar & kendaraan), service voucher, kompresi gambar quotation, multi-currency, dan deposit invoice Excel.",
+        result: "Satu portal terpadu dari katalog harga vendor hingga service voucher & operasional keuangan tur",
         techStack: ["Laravel 13", "Tailwind CSS", "esbuild", "PHP 8.3"],
         liveUrl: "https://github.com/mizhuhara",
         accent: "#2563EB",
@@ -219,9 +219,24 @@ export const portfolioFolders: PortfolioFolder[] = [
   {
     id: "web-app",
     category: "Web App",
-    tagline: "Dashboard, platform baca, AI vision, dan sistem operasional skalabel.",
-    countLabel: "04 Proyek",
+    tagline: "Dashboard, peta GIS, AI vision, dan sistem operasional skalabel.",
+    countLabel: "05 Proyek",
     projects: [
+      {
+        id: "bali-green-map",
+        title: "Bali Green Map",
+        client: "Platform GIS Lingkungan Bali",
+        year: "2026",
+        image: "/images/bali-green-map.jpg",
+        problem:
+          "Informasi lokasi fasilitas ramah lingkungan, bank sampah, dan titik daur ulang di seluruh kabupaten/kota Bali belum terpusat dan sulit dijelajahi publik secara interaktif.",
+        solution:
+          "Membangun platform geografis split-screen berbasis MapLibre GL & PostGIS (9 kabupaten/kota, 8 kategori eco-facility), API GeoJSON, kontribusi lokasi publik dengan moderasi admin, serta panel analitik RBAC.",
+        result: "Eksplorasi fasilitas hijau Bali tanpa login & alur verifikasi kontribusi warga berjalan terpusat",
+        techStack: ["Rust", "React 19", "Inertia.js", "MapLibre GL", "PostGIS", "TypeScript", "Tailwind CSS"],
+        liveUrl: "https://github.com/mizhuhara/BaliGreenMap",
+        accent: "#2563EB",
+      },
       {
         id: "caturmc-vision",
         title: "caturMC — AI Chess Vision",
